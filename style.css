@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    width:100%;
+    display: flex;
+    color: white;
+
+}
+.left{
+    width:20%;
+    height: 100%;
+    background-color:#0a2a66;
+    display: block;
+    flex-direction: column;
+    position: fixed;       /* stays fixed on the left */
+    top: 0;
+    left: 0;
+
+}
+.left h1{
+    padding: 20px;
+}
+.left-div a {
+      
+      text-decoration: none;
+      color: white;
+      display: block;
+      padding: 20px 20px;
+      display: flex;
+      gap: 20px;
+
+}
+.left-div h3{
+    margin-right: 20px;
+    font-size: 20px;
+}
+
+
+.left-div a:hover{
+    background-color: skyblue;
+    background-size: cover;
+    border: 1px solid white;
+}
+.left-div-bottom{
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    gap: 20px;
+    padding-left: 20px;
+}
+.left-div-bottom img{
+    width: 40px;
+      height: 40px;
+      border-radius: 50%;
+}
+.left-div-bottom h4{
+    margin-top: 10px;
+}
+.fa-regular{
+    font-size: 15px;
+}
+
+.right{
+    width:80%;
+    height: 100%;
+    color: #0a2a66;
+    margin-left: 300px;   
+    padding: 20px;
+
+
+}
+.right h1{
+    margin-top: 10px;
+    margin-left: 15px;
+
+}
+.section{
+    margin-top: 10px;
+    margin-left: 20px;
+    
+
+}
+.section h3{
+    font-size: 25px;
+}
+.right-images1{
+    width: 100%;
+    gap:30px;
+    flex-direction: row;
+    display: flex;
+}
+.right img{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+.right-images2{
+    width: 100%;
+    gap:30px;
+    flex-direction: row;
+    display: flex;
+    margin-top: 10px;
+}
